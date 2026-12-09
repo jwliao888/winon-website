@@ -62,7 +62,7 @@ section{position:relative;z-index:2}
 
 /* ===== 導覽（深色橫列，參考 Gridword 排版） ===== */
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(5,8,15,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06);transition:background .35s,backdrop-filter .35s,border-color .35s}
-.nav-inner{max-width:1200px;margin:0 auto;padding:0 32px;height:100px;display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .35s}
+.nav-inner{max-width:var(--maxw);margin:0 auto;padding:0 32px;height:100px;display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .35s}
 .nav.solid{background:rgba(5,8,15,.92);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
 .nav.solid .nav-inner{height:76px}
 .logo{font-family:var(--font-mono);font-weight:700;font-size:26px;letter-spacing:.14em;
@@ -302,6 +302,7 @@ footer{border-top:1px solid var(--line);padding:66px 0 40px;position:relative;z-
 }
 @media (max-width:820px){
   .wrap{padding:0 22px}
+  .nav-inner{padding:0 22px}
   .nav-links{display:none}
   .burger{display:flex}
   .nav-links.open{display:flex;flex-direction:column;gap:0;align-items:stretch;position:absolute;top:100%;left:0;right:0;background:rgba(5,8,15,.97);border-bottom:1px solid var(--line);padding:12px 22px 22px;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
